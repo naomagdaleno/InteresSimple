@@ -6,18 +6,17 @@ namespace InteresSimple.Maui.Models
 {
     public static class CalculadoraInteresSimple
     {
-        public static double CalcularInteresSimple(double capital, double tasaInteres, double tiempo)
+        public static decimal CalcularInteresDelPeriodo(decimal capital, decimal tasaInteres, decimal tiempo)
         {
-            // Fórmula del interés simple: I = C * r * t
-            double interes = capital * (tasaInteres / 100) * tiempo;
+            decimal interes = capital * (tasaInteres / 100m) * tiempo;
             return interes;
         }
-        public static double CalculadoraImporteTotalPagado(double capital, double interes)
-        {
-            // Monto total = Capital + Interés
-            double montoTotal = capital + interes;
-            return montoTotal;
 
+        public static decimal CalcularImporteTotalPagado(decimal capital, decimal interes)
+        {
+            decimal importeTotal = capital + interes;
+            return importeTotal;
         }
     }
 }
+
