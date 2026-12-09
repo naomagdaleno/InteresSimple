@@ -14,7 +14,7 @@
             Grid.Column="0">
 
             <Grid
-                RowDefinitions="*,*,*"
+                RowDefinitions="*,*,*,*"
                 ColumnDefinitions="Auto,*,Auto"
                 Padding="16"
                 RowSpacing="8"
@@ -81,7 +81,7 @@
             Grid.Column="0">
 
             <Grid
-                RowDefinitions="*,*,*"
+                RowDefinitions="*,*,*,*"
                 ColumnDefinitions="*,Auto"
                 Padding="16"
                 RowSpacing="8"
